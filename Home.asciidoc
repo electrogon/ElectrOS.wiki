@@ -1,9 +1,9 @@
 Welcome to the ElectrOS wiki!
 
-Our goal is to develop a quick and intuitive Operating System for the Raspberry Pi. This OS will be aimed at people using the Raspberry Pi touchscreen, althought the end goal will be to have one Operating system that can be used with a mouse, a touchscreen, a controller, and IoT.
+Our goal is to develop a quick and intuitive Operating System for the Raspberry Pi. This OS will be aimed at people using the Raspberry Pi touchscreen, although the end goal will be to have one Operating system that can be used with a mouse, a touchscreen, a controller, and IoT.
 
 For more Information visit our website at: electros.cf
 
-ElectrOS is currently: **UNDER DEVELOPEMENT**
+ElectrOS is currently: **UNDER DEVELOPMENT**
 
 Estimated release for next version(**BETA**): October 5th, 2016 
