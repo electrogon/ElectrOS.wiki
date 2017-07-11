@@ -6,4 +6,5 @@ For more Information visit our website at: electros.cf
 
 ElectrOS is currently: **UNDER DEVELOPMENT**
 
-Estimated release for next version(**BETA**): October 5th, 2016 
+Estimated release for next version(**ALPHA**): July 11th, 2017
+Estimated release for next version(**BETA**): October 5th, 2017 
